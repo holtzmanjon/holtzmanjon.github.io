@@ -119,7 +119,7 @@ of view.
 We prepared a mosaic of the coarse focus run images of a star (top panel
 of image), along with simulated
 images with spherical aberation at corresponding focus positions (bottom panel). These
-were shown to project management by me at a meeting at GSFC on July 25. I believe
+were shown to project management by me at a meeting at GSFC on June 25. I believe
 that these were the final, absolutely convincing, evidence that convinced
 management that there was a severe, uncorrectable problem, and put all
 efforts to deny this at rest.
